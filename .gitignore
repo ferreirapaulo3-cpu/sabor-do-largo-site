@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+
+# environment / secrets
+.env
+.env.*
+
+# Playwright
+playwright-report/
+test-results/
+playwright/.cache/
+*-screenshot*.png
+*.png
+!images/**
+!logo-sabor-do-largo.webp
+
+# build output
+dist/
+build/
+out/
+.next/
+.cache/
+
+# temporary files
+*.tmp
+*.temp
+_before.html
+_*.html
+.DS_Store
+Thumbs.db
+
+# tool-local state
+.impeccable/

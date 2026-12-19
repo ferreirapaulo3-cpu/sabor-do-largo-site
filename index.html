@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#9FAC8F">
+  <meta name="description" content="Sabor do Largo — cafetaria e padaria de bairro no Largo Alexandre Gusmão, Damaia. Café, pequeno-almoço e pão fresco ao longo do dia.">
+  <meta property="og:title" content="Sabor do Largo | Cafetaria & Padaria — Damaia">
+  <meta property="og:description" content="Café, pequeno-almoço e pão fresco no Largo Alexandre Gusmão, Damaia. 4,9 estrelas em 55 opiniões no Google.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="logo-sabor-do-largo.webp">
+  <meta property="og:locale" content="pt_PT">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Sabor do Largo","telephone":"+351938908523","sameAs":["https://www.instagram.com/sabordolargo/","https://www.facebook.com/sabordolargo.padaria/"],"priceRange":"€","address":{"@type":"PostalAddress","streetAddress":"Largo Alexandre Gusmão 12E","addressLocality":"Damaia, Amadora","postalCode":"2720-122","addressCountry":"PT"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"55","bestRating":"5"}}
+  </script>
+  <title>Sabor do Largo | Cafetaria & Padaria — Damaia</title>
+  <style>
+    :root {
+      --sage:#9FAC8F; --green:#35512F; --green-deep:#223018; --crust:#9C5E24; --ink:#262420; --paper:#FAF6EF;
+      --white:#fff; --line:#E2DCCD; --muted:#655E52;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.55}
+    a{color:inherit}
+    .wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}
+    .topbar{background:var(--green);color:#fff;font-size:.82rem}
+    .topbar-inner{min-height:40px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .topbar a{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.55)}
+    header{background:var(--paper);position:relative;z-index:5;border-bottom:1px solid var(--line)}
+    .nav{height:96px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+    .brand{display:flex;align-items:center;gap:13px;text-decoration:none;min-width:0}
+    .brand img{width:72px;height:72px;object-fit:cover}
+    .brand-name{font-family:var(--serif);font-size:1.25rem;line-height:1.05;letter-spacing:-.03em}
+    .brand-sub{display:block;font:600 .7rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+    .navlinks{display:flex;align-items:center;gap:28px;font-size:.9rem}
+    .navlinks a{text-decoration:none}
+    .navlinks a:hover{color:var(--green)}
+    .nav-cta,.button{display:inline-flex;justify-content:center;align-items:center;gap:10px;padding:13px 19px;border:1px solid var(--green);background:var(--green);color:white;text-decoration:none;font-weight:650;font-size:.9rem;transition:background .2s,color .2s,border-color .2s}
+    .nav-cta:hover,.button:hover{background:var(--green-deep);border-color:var(--green-deep)}
+    .menu-toggle{display:none;border:1px solid var(--line);background:transparent;color:var(--ink);padding:10px 12px;font:inherit}
+    .hero{padding:42px 0 74px}
+    .hero-grid{display:grid;grid-template-columns:1fr 1.02fr;gap:54px;align-items:center}
+    .eyebrow{display:flex;align-items:center;gap:10px;color:var(--green);font-size:.76rem;font-weight:750;letter-spacing:.16em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:28px;height:1px;background:var(--green)}
+    h1,h2,h3,p{margin-top:0}
+    h1{font:400 clamp(3.35rem,6.6vw,6.3rem)/1.04 var(--serif);letter-spacing:-.04em;margin:23px 0 22px;max-width:620px}
+    h1 span{color:var(--green)}
+    .hero-copy{text-wrap:pretty;font-size:1.08rem;line-height:1.75;color:#5A5240;max-width:520px;margin-bottom:28px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .button.secondary{background:transparent;color:var(--green)}
+    .button.secondary:hover{background:var(--green);color:white}
+    .quick-facts{display:flex;gap:24px;flex-wrap:wrap;margin-top:34px;padding-top:22px;border-top:1px solid var(--line)}
+    .fact strong{display:block;font:400 1.45rem var(--serif);color:var(--green)}
+    .fact span{font-size:.76rem;color:var(--muted)}
+    .fact strong .stars{display:inline;font:400 .8rem var(--sans);letter-spacing:.08em;color:var(--crust)}
+    a:focus-visible,button:focus-visible{outline:3px solid var(--crust);outline-offset:3px}
+    .map-panel iframe{width:100%;flex:1;min-height:250px;border:0;filter:saturate(.8)}
+    .hero-photo{position:relative;min-height:510px;background:#ECE7DA;border:1px solid #DED6C2;overflow:hidden}
+    .photo-placeholder{height:100%;min-height:inherit;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;color:#5E5848;background:linear-gradient(135deg,#EDE8DB,#E1D9C5)}
+    .photo-placeholder .inner{max-width:260px}
+    .photo-placeholder svg{width:46px;height:46px;margin-bottom:13px;stroke:var(--green);fill:none;stroke-width:1.3}
+    .photo-placeholder strong{display:block;font:400 1.55rem var(--serif);margin-bottom:5px}
+    .photo-placeholder small{font-size:.78rem;color:#6B6454}
+    .photo-tag{position:absolute;left:20px;bottom:20px;background:var(--paper);padding:10px 14px;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase}
+    .section{padding:82px 0}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}
+    .section-kicker{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--green);font-weight:750;margin-bottom:12px}
+    h2{font:400 clamp(2.5rem,4.6vw,4.3rem)/1.02 var(--serif);letter-spacing:-.04em;margin-bottom:0}
+    .section-intro{max-width:380px;color:var(--muted);margin-bottom:3px}
+    .offer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .offer{background:#fff;border:1px solid var(--line);padding:25px 25px 28px;min-height:190px}
+    .offer-mark{width:34px;height:1px;background:var(--sage);margin-bottom:24px}
+    .offer h3{font:400 1.65rem var(--serif);margin-bottom:8px}
+    .offer p{font-size:.9rem;color:var(--muted);margin:0;max-width:280px}
+    .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .review{background:#fff;border:1px solid var(--line);padding:26px;margin:0;display:flex;flex-direction:column;gap:14px}
+    .review .stars{color:var(--crust);letter-spacing:.1em;font-size:.95rem}
+    .review blockquote{margin:0;line-height:1.65;flex:1}
+    .review figcaption{font-size:.85rem;color:var(--muted)}
+    .reviews-link{display:inline-block;margin-top:24px;color:var(--green);font-weight:700}
+    .photo{position:relative;overflow:hidden;background:#ECE7DA;margin:0}
+    .photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.1,.9,.75,1)}
+    @media(hover:hover){.photo:hover img{transform:scale(1.2)}}
+    .photo figcaption{position:absolute;left:12px;bottom:12px;background:var(--paper);padding:7px 11px;font-size:.78rem;font-weight:650}
+    .hero-photo .photo{position:absolute;inset:0}
+    .gallery{background:#F1ECDF}
+    .gallery-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:220px 220px;gap:14px}
+    .gallery-grid .photo-placeholder{min-height:0}
+    .gallery-grid .large{grid-row:span 2}
+    .gallery-grid .wide{grid-column:span 2}
+    .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+    .visit-copy h2{margin-bottom:22px}
+    .address{font-size:1.05rem;line-height:1.7;margin-bottom:22px}
+    .details{border-top:1px solid var(--line);margin-top:26px}
+    .detail{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+    .detail span:first-child{color:var(--muted)}
+    .detail strong{text-align:right;font-weight:650}
+    .map-panel{min-height:410px;background:#ECE7DA;border:1px solid #DED6C2;display:flex;flex-direction:column;justify-content:space-between;padding:25px}
+    .map-art{flex:1;display:grid;place-items:center;min-height:250px;position:relative;overflow:hidden}
+    .map-art:before,.map-art:after{content:"";position:absolute;width:130%;height:1px;background:#CFC6B0;transform:rotate(-25deg)}
+    .map-art:after{transform:rotate(32deg)}
+    .pin{position:relative;z-index:1;width:54px;height:54px;border-radius:50%;background:var(--green);display:grid;place-items:center;color:white;box-shadow:0 0 0 10px rgba(53,81,47,.14)}
+    .pin svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.6}
+    .map-caption{background:var(--paper);padding:17px}
+    .map-caption strong{display:block;font:400 1.35rem var(--serif);margin-bottom:3px}
+    .map-caption span{font-size:.82rem;color:var(--muted)}
+    .map-caption a{display:inline-block;margin-top:12px;color:var(--green);font-weight:700;font-size:.85rem}
+    .closing{background:var(--green);color:#fff;padding:62px 0}
+    .closing-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}
+    .closing h2{font-size:clamp(2.4rem,4vw,3.8rem);max-width:620px}
+    .closing p{margin:12px 0 0;color:rgba(255,255,255,.9)}
+    .closing .button{background:#fff;border-color:#fff;color:var(--green);white-space:nowrap}
+    .closing .button:hover{color:#fff}
+    .closing .button:hover{background:transparent;color:#fff;border-color:#fff}
+    footer{padding:28px 0;background:var(--green-deep);color:#F8F5EC;font-size:.82rem}
+    .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .footer-links{display:flex;gap:20px;flex-wrap:wrap}
+    footer a{color:#fff;text-decoration:none}
+    footer a:hover{text-decoration:underline}
+    .note{font-size:.72rem;color:rgba(255,255,255,.68);margin-top:10px}
+    @media(max-width:999px){.br-d{display:none}}
+    @media(max-width:800px){
+      .wrap{width:min(100% - 36px,620px)}
+      .nav{height:80px}.brand img{width:60px;height:60px}
+      .menu-toggle{display:block}
+      .navlinks{display:none;position:absolute;top:80px;left:0;right:0;background:var(--paper);padding:20px 24px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:18px}
+      .navlinks.open{display:flex}
+      .nav-cta{align-self:flex-start}
+      .hero{padding:30px 0 58px}
+      .hero-grid{grid-template-columns:1fr;gap:34px}
+      h1{font-size:clamp(3.35rem,14vw,5.4rem);max-width:540px}
+      .hero-photo{min-height:350px}
+      .section{padding:62px 0}
+      .section-head{display:block}.section-intro{margin-top:18px}
+      .offer-grid,.reviews-grid{grid-template-columns:1fr;gap:10px}
+      .offer{min-height:0;padding:22px}
+      .offer-mark{margin-bottom:15px}
+      .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:220px 170px 170px}
+      .gallery-grid .large{grid-row:span 2}
+      .gallery-grid .wide{grid-column:span 2}
+      .visit-grid{grid-template-columns:1fr;gap:30px}
+      .map-panel{min-height:340px}
+      .closing-inner{display:block}.closing .button{margin-top:24px}
+      .footer-inner{align-items:flex-start;flex-direction:column}
+    }
+    @media(max-width:420px){
+      .topbar-inner span:last-child{display:none}
+      .hero-actions .button{width:100%}
+      .quick-facts{gap:17px}
+      .gallery-grid{grid-template-rows:180px 145px 145px;gap:8px}
+      .photo-placeholder{padding:15px}
+      .detail{font-size:.83rem}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap topbar-inner">
+    <span>Um café, um pão fresco, um momento teu.</span>
+    <span><a href="tel:+351938908523">+351 938 908 523</a> · Damaia, Amadora</span>
+  </div></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="Sabor do Largo — início">
+        <img src="logo-sabor-do-largo.webp" alt="Logótipo Sabor do Largo" width="72" height="72" decoding="async">
+        <span><span class="brand-name">Sabor do Largo</span><span class="brand-sub">Cafetaria & Padaria</span></span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="navlinks" aria-label="Abrir menu">Menu</button>
+      <nav class="navlinks" id="navlinks" aria-label="Navegação principal">
+        <a href="#casa">A casa</a><a href="#opinioes">Opiniões</a><a href="#fotografias">Espaço</a><a href="#visitar">Como chegar</a>
+        <a class="nav-cta" href="https://wa.me/351938908523?text=Ol%C3%A1%21%20Gostava%20de%20saber%20mais%20sobre%20o%20Sabor%20do%20Largo." target="_blank" rel="noopener">Falar connosco</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Cafetaria & padaria de bairro · Damaia</div>
+          <h1>O sabor de<br><span>estar por casa.</span></h1>
+          <p class="hero-copy">Café acabado de tirar, pequeno-almoço sem pressa<br class="br-d"> e pão fresco para levar.<br> Um lugar simples e próximo, no coração da Damaia.</p>
+          <div class="hero-actions">
+            <a class="button" href="tel:+351938908523">Ligar · 938 908 523</a>
+            <a class="button secondary" href="https://wa.me/351938908523?text=Ol%C3%A1%21%20Gostava%20de%20saber%20mais%20sobre%20o%20Sabor%20do%20Largo." target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+          <div class="quick-facts">
+            <div class="fact"><strong>4,9 <span class="stars" aria-hidden="true">★★★★★</span></strong><span>55 opiniões no Google</span></div>
+            <div class="fact"><strong>1–5 €</strong><span>faixa de preço</span></div>
+            <div class="fact"><strong>Seg–Sáb</strong><span>fecha às 19:00</span></div>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <figure class="photo"><img src="images/fachada.webp" alt="Fachada do Sabor do Largo, com toldo verde, bicicleta branca à porta e esplanada" width="1060" height="765" fetchpriority="high" style="object-position:25% 50%"></figure>
+          <div class="photo-tag">O teu lugar na Damaia</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="casa">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-kicker">Pequenos prazeres, todos os dias</div><h2>O bom sabor<br>da rotina.</h2></div>
+          <p class="section-intro">Para começar o dia, fazer uma pausa ou levar para casa. Passa pelo Sabor do Largo.</p>
+        </div>
+        <div class="offer-grid">
+          <article class="offer"><div class="offer-mark"></div><h3>Pequeno-almoço</h3><p>Uma pausa tranquila para começar bem a manhã, com café e algo acabado de preparar.</p></article>
+          <article class="offer"><div class="offer-mark"></div><h3>Café & pausa</h3><p>Um café ao balcão ou um momento de descanso no teu dia, sempre por perto.</p></article>
+          <article class="offer"><div class="offer-mark"></div><h3>Pão fresco</h3><p>Passa para escolher pão e levar um pouco do sabor do bairro para casa.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="opinioes" style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-kicker">4,9 em 5 · 55 opiniões no Google</div><h2>Quem passa,<br>volta.</h2></div>
+          <p class="section-intro">Palavras de quem já passou pelo Sabor do Largo.</p>
+        </div>
+        <div class="reviews-grid">
+          <figure class="review"><span class="stars" aria-label="5 estrelas">★★★★★</span><blockquote>Tudo sempre muito fresco e saboroso! Os bolinhos são excelentes, nota-se a qualidade e o cuidado em tudo. O espaço é muito limpo e acolhedor, e o atendimento também foi ótimo. Para mim, já é a melhor padaria da Damaia.</blockquote><figcaption>Tetiana Uvarova, no Google</figcaption></figure>
+          <figure class="review"><span class="stars" aria-label="5 estrelas">★★★★★</span><blockquote>Local acolhedor, atendimento excelente, os funcionários são extremamente atenciosos, prestativos e simpáticos. Indico, pois, além do bom ambiente, a comida é fresca e deliciosa.</blockquote><figcaption>Julia Duque, no Google</figcaption></figure>
+          <figure class="review"><span class="stars" aria-label="5 estrelas">★★★★★</span><blockquote>Atendimento 5 estrelas e produtos de excelente qualidade. Vou voltar brevemente. Recomendo.</blockquote><figcaption>Cristina Afonso, no Google</figcaption></figure>
+        </div>
+        <a class="reviews-link" href="https://www.google.com/maps/search/?api=1&query=Sabor%20do%20Largo%20Largo%20Alexandre%20Gusm%C3%A3o%2012E%20Amadora" target="_blank" rel="noopener">Ver as 55 opiniões no Google ↗</a>
+      </div>
+    </section>
+
+    <section class="section gallery" id="fotografias">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-kicker">Um espaço familiar</div><h2>Por dentro<br>do Largo.</h2></div>
+          <p class="section-intro">O balcão, o pão, o café e as tostas de todos os dias.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="photo large"><img src="images/balcao.webp" alt="Balcão do Sabor do Largo com pão, queijos e enchidos" width="816" height="1020" loading="lazy"><figcaption>O balcão</figcaption></figure>
+          <figure class="photo"><img src="images/pao.webp" alt="Pão fresco e pão rústico na vitrine" width="395" height="400" loading="lazy"><figcaption>Pão fresco</figcaption></figure>
+          <figure class="photo"><img src="images/cafe.webp" alt="Galão e sumo de laranja numa mesa da esplanada" width="720" height="620" loading="lazy"><figcaption>Café e sumos</figcaption></figure>
+          <figure class="photo wide"><img src="images/tosta.webp" alt="Tosta mista grelhada com sumo de laranja" width="765" height="430" loading="lazy" style="object-position:50% 60%"><figcaption>Tostas</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="visitar">
+      <div class="wrap visit-grid">
+        <div class="visit-copy">
+          <div class="section-kicker">Estamos à tua espera</div>
+          <h2>Passa pelo<br>Sabor do Largo.</h2>
+          <p class="address">Largo Alexandre Gusmão 12E<br>Damaia, 2720-122 Amadora</p>
+          <a class="button" href="https://www.google.com/maps/dir/?api=1&destination=Largo%20Alexandre%20Gusm%C3%A3o%2012E%2C%20Damaia%2C%202720-122%20Amadora" target="_blank" rel="noopener">Ver direções</a>
+          <div class="details">
+            <div class="detail"><span>Telefone</span><strong><a href="tel:+351938908523">+351 938 908 523</a></strong></div>
+            <div class="detail"><span>Dias e horário</span><strong>Segunda a sábado · fecha às 19:00</strong></div>
+            <div class="detail"><span>Preço médio</span><strong>1–5 €</strong></div>
+            <div class="detail"><span>Instagram</span><strong><a href="https://www.instagram.com/sabordolargo/" target="_blank" rel="noopener">@sabordolargo</a></strong></div>
+            <div class="detail"><span>Facebook</span><strong><a href="https://www.facebook.com/sabordolargo.padaria/" target="_blank" rel="noopener">Sabor do Largo</a></strong></div>
+            <div class="detail"><span>Opiniões Google</span><strong>4,9 ★ · 55 opiniões</strong></div>
+          </div>
+        </div>
+        <div class="map-panel" aria-label="Localização do Sabor do Largo">
+          <iframe title="Mapa: Largo Alexandre Gusmão 12E, Damaia" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Largo%20Alexandre%20Gusm%C3%A3o%2012E%2C%202720-122%20Amadora&output=embed"></iframe>
+          <div class="map-caption"><strong>Largo Alexandre Gusmão 12E</strong><span>Damaia · 2720-122 Amadora</span><br><a href="https://www.google.com/maps/dir/?api=1&destination=Largo%20Alexandre%20Gusm%C3%A3o%2012E%2C%20Damaia%2C%202720-122%20Amadora" target="_blank" rel="noopener">Abrir no Google Maps ↗</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="wrap closing-inner">
+        <div><h2>O próximo café<br>pode ser aqui.</h2><p>Largo Alexandre Gusmão · Damaia</p></div>
+        <a class="button" href="https://wa.me/351938908523?text=Ol%C3%A1%21%20Gostava%20de%20saber%20mais%20sobre%20o%20Sabor%20do%20Largo." target="_blank" rel="noopener">Enviar mensagem no WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div>© <span id="year">2026</span> Sabor do Largo · Cafetaria & Padaria</div>
+      <div class="footer-links"><a href="tel:+351938908523">Ligar</a><a href="https://wa.me/351938908523?text=Ol%C3%A1%21%20Gostava%20de%20saber%20mais%20sobre%20o%20Sabor%20do%20Largo." target="_blank" rel="noopener">WhatsApp</a><a href="#visitar">Localização</a><a href="https://www.instagram.com/sabordolargo/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/sabordolargo.padaria/" target="_blank" rel="noopener">Facebook</a></div>
+    </div>
+  </footer>
+  <script>
+    const toggle=document.querySelector('.menu-toggle');
+    const nav=document.querySelector('.navlinks');
+    toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});
+    nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
