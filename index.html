@@ -36,9 +36,11 @@
     .navlinks a:hover{color:var(--sage-light)}
     .nav-cta,.button{display:inline-flex;justify-content:center;align-items:center;gap:10px;padding:13px 19px;border:1px solid var(--green);background:var(--green);color:white;text-decoration:none;font-weight:650;font-size:.9rem;transition:background .2s,color .2s,border-color .2s}
     .nav-cta:hover,.button:hover{background:var(--green-deep);border-color:var(--green-deep)}
-    .nav-cta{background:var(--paper);border-color:var(--paper);color:var(--green)}
-    .nav-cta:hover{background:var(--sage-light);border-color:var(--sage-light)}
-    .navlinks .nav-cta,.navlinks .nav-cta:hover{color:var(--green)}
+    .nav-cta{background:#fff;border-color:#fff;color:var(--green)}
+    .nav-cta:hover{background:transparent;border-color:#fff}
+    .navlinks .nav-cta{color:var(--green)}
+    .navlinks .nav-cta:hover{color:#fff}
+    .invert-hover:hover{background:#fff;border-color:var(--green);color:var(--green)}
     header a:focus-visible,header button:focus-visible{outline:3px solid var(--paper);outline-offset:3px}
     .menu-toggle{display:none;border:1px solid var(--paper);background:transparent;color:var(--paper);padding:10px 12px;font:inherit}
     .menu-toggle:hover{border-color:var(--sage-light);color:var(--sage-light)}
@@ -179,7 +181,7 @@
           <h1>O sabor de<br><span>estar por casa.</span></h1>
           <p class="hero-copy">Café acabado de tirar, pequeno-almoço sem pressa<br class="br-d"> e pão fresco para levar.<br> Um lugar simples e próximo, no coração da Damaia.</p>
           <div class="hero-actions">
-            <a class="button" href="tel:+351938908523">Ligar · 938 908 523</a>
+            <a class="button invert-hover" href="tel:+351938908523">Ligar · 938 908 523</a>
             <a class="button secondary" href="https://wa.me/351938908523?text=Ol%C3%A1%21%20Gostava%20de%20saber%20mais%20sobre%20o%20Sabor%20do%20Largo." target="_blank" rel="noopener">WhatsApp</a>
           </div>
           <div class="quick-facts">
@@ -245,7 +247,7 @@
           <div class="section-kicker">Estamos à tua espera</div>
           <h2>Passa pelo<br>Sabor do Largo.</h2>
           <p class="address">Largo Alexandre Gusmão 12E<br>Damaia, 2720-122 Amadora</p>
-          <a class="button" href="https://www.google.com/maps/dir/?api=1&destination=Largo%20Alexandre%20Gusm%C3%A3o%2012E%2C%20Damaia%2C%202720-122%20Amadora" target="_blank" rel="noopener">Ver direções</a>
+          <a class="button invert-hover" href="https://www.google.com/maps/dir/?api=1&destination=Largo%20Alexandre%20Gusm%C3%A3o%2012E%2C%20Damaia%2C%202720-122%20Amadora" target="_blank" rel="noopener">Ver direções</a>
           <div class="details">
             <div class="detail"><span>Telefone</span><strong><a href="tel:+351938908523">+351 938 908 523</a></strong></div>
             <div class="detail"><span>Dias e horário</span><strong>Segunda a sábado · fecha às 19:00</strong></div>
